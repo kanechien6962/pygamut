@@ -76,4 +76,4 @@ To package the application into a standalone Windows binary:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE) (or specify your license here).
+This project is licensed under the [MIT License](LICENSE) 
