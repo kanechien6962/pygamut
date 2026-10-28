@@ -35,7 +35,7 @@ pygamut/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/pygamut.git
+   git clone https://github.com/kanechien6962/pygamut.git
    cd pygamut
    ```
 
