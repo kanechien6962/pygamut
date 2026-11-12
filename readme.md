@@ -1,8 +1,8 @@
-# PyGamut
+# Gamut Analyzer (PyGamut)
 
 ![gamut_ui](./gamut_ui.png)
 
-`PyGamut` is a Python-based utility tool designed for analyzing, processing, and evaluating display/color gamuts, color accuracy, or image color distributions. The repository includes executable packaging scripts for Windows deployment and a VS Code workspace configuration.
+`PyGamut` is a Python-based utility tool designed for analyzing, processing, and evaluating display/color gamuts, color accuracy, or image color distributions.
 
 ---
 
@@ -20,8 +20,7 @@ pygamut/
 ├── gamut_analyzer.py          # Main entry point and analysis logic
 ├── build_exe.bat              # Batch script to build executable via PyInstaller or cx_Freeze
 ├── Ilitek_256x256.ico         # Application icon file
-├── requirements.txt           # Python library dependencies
-└── .gitignore                 # Git ignore rules for build artifacts and temporary files
+└── requirements.txt           # Python library dependencies
 ```
 
 ---
