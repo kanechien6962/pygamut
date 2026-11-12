@@ -1,5 +1,7 @@
 # PyGamut
 
+![gamut_ui](./gamut_ui.png)
+
 `PyGamut` is a Python-based utility tool designed for analyzing, processing, and evaluating display/color gamuts, color accuracy, or image color distributions. The repository includes executable packaging scripts for Windows deployment and a VS Code workspace configuration.
 
 ---
